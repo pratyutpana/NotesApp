@@ -10,14 +10,14 @@ body{
     font-family:Arial, Helvetica, sans-serif;
 }
 
-/* Main Container */
+
 
 .container{
     display:flex;
     height:100vh;
 }
 
-/* Left Side */
+
 
 .form{
     width:50%;
@@ -65,7 +65,7 @@ body{
     transform:scale(0.95);
 }
 
-/* Right Side */
+
 
 .right{
     width:50%;
@@ -77,7 +77,7 @@ body{
     font-size:40px;
 }
 
-/* Notes */
+
 
 .notes{
     display:flex;
@@ -88,7 +88,7 @@ body{
     height:85%;
 }
 
-/* Single Note */
+
 
 .note{
     width:170px;
@@ -110,7 +110,7 @@ body{
     color:black;
 }
 
-/* Remove black background from children */
+
 
 .note *,
 .note h3,
