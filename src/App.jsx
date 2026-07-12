@@ -1,5 +1,28 @@
 import React, { useState } from 'react'
 
+const App = () => {
+  const [title, setTitle] = useState("");
+  const [details, setDetails] = useState("");
+  const [task, setTask] = useState([]);
+
+  const submitHandler = (e) => {
+    e.preventDefault();
+
+    const copyTask = [...task];
+    copyTask.push({ title, details });
+
+    setTask(copyTask);
+
+    setTitle("");
+    setDetails("");
+  };
+
+  const deleteNote = (idx) => {
+    const copyTask = [...task];
+    copyTask.splice(idx, 1);
+    setTask(copyTask);
+  };
+
   return (
     <div className="container">
       <form onSubmit={submitHandler} className="form">
@@ -44,6 +67,6 @@ import React, { useState } from 'react'
       </div>
     </div>
   );
-
+};
 
 export default App;
